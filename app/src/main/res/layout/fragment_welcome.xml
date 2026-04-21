@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="32dp">
+
+    <!-- App Icon -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_app_logo"
+        android:contentDescription="App Icon"
+        android:layout_marginBottom="24dp" />
+
+    <!-- App Name — fixed single line, auto-shrinks to fit -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_title"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:textAlignment="center"
+        android:maxLines="1"
+        android:autoSizeTextType="uniform"
+        android:autoSizeMinTextSize="16sp"
+        android:autoSizeMaxTextSize="24sp"
+        android:layout_marginBottom="6dp" />
+
+    <!-- Tagline — language-specific -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_subtitle"
+        android:textSize="15sp"
+        android:textColor="@color/text_secondary"
+        android:textAlignment="center"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Name Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/welcome_enter_name"
+        android:layout_marginBottom="24dp"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/welcome_name_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPersonName" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Dietary Profile Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/dietary_profile"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Dietary Restriction Chips -->
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/welcome_dietary_chips"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/welcome_chip_dairy_free"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dairy_free"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:checkable="true" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/welcome_chip_gluten_free"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/gluten_free"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:checkable="true" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/welcome_chip_low_sodium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/low_sodium"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:checkable="true" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/welcome_chip_vegan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/vegan"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:checkable="true" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/welcome_chip_nut_allergy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nut_allergy"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:checkable="true" />
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Language Selector -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/language_label"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="8dp" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        app:singleSelection="true"
+        app:selectionRequired="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/welcome_chip_english"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/language_english"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:checkable="true"
+            android:checked="true" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/welcome_chip_arabic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/language_arabic"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:checkable="true" />
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Get Started Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/welcome_get_started_btn"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/welcome_get_started"
+        android:textSize="16sp"
+        app:cornerRadius="28dp" />
+
+</LinearLayout>
+</androidx.core.widget.NestedScrollView>

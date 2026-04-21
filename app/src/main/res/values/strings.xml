@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFC-AI Shopping</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_message">Good morning, %s</string>
+    <string name="nfc_status_on">NFC Active</string>
+    <string name="nfc_status_off">NFC Disabled</string>
+    <string name="nfc_instruction">Bring your phone near a product to scan</string>
+    <string name="nfc_not_supported">NFC is not supported on this device</string>
+    <string name="nfc_disabled_message">NFC is disabled. Please enable it in Settings to scan products.</string>
+    <string name="enable_nfc">Enable NFC</string>
+    <string name="recent_scans">Recent Scans</string>
+    <string name="no_recent_scans">No scans yet. Try scanning a product!</string>
+    <string name="search_hint">Search products...</string>
+    <string name="search_not_found">Product not found</string>
+
+    <!-- Product Detail -->
+    <string name="product_detail">Product Detail</string>
+    <string name="nutrition_info">Nutrition Information</string>
+    <string name="calories_label">Calories</string>
+    <string name="protein_label">Protein</string>
+    <string name="carbs_label">Carbs</string>
+    <string name="fat_label">Fat</string>
+    <string name="per_100g">per 100g</string>
+    <string name="allergens_label">Common Allergies</string>
+    <string name="ingredients_label">Ingredients</string>
+    <string name="ai_recommendations">AI Recommendations</string>
+    <string name="ai_unavailable">AI recommendations unavailable</string>
+    <string name="read_aloud">Read Aloud</string>
+    <string name="match_percent">%d%% match</string>
+    <string name="allergen_warning_title">⚠️ Allergen Warning</string>
+    <string name="allergen_warning_message">This product contains allergens that conflict with your dietary profile: %s</string>
+
+    <!-- History -->
+    <string name="scan_history">Scan History</string>
+    <string name="no_history">No scan history yet</string>
+    <string name="clear_history">Clear History</string>
+    <string name="filter_all">All</string>
+    <string name="filter_allergens">⚠ Allergens</string>
+    <string name="filter_safe">✓ Safe</string>
+    <string name="filter_today">Today</string>
+    <string name="time_just_now">Just now</string>
+    <string name="time_minutes_ago">%d min ago</string>
+    <string name="time_hours_ago">%d hr ago</string>
+    <string name="time_days_ago">%d days ago</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="user_profile">User Profile</string>
+    <string name="user_name">Name</string>
+    <string name="stats">Statistics</string>
+    <string name="total_scans">Total Scans</string>
+    <string name="alternatives_used">Alternatives Used</string>
+    <string name="allergen_alerts">Allergen Alerts</string>
+    <string name="dietary_profile">Dietary Profile</string>
+    <string name="dairy_free">Dairy-Free</string>
+    <string name="gluten_free">Gluten-Free</string>
+    <string name="low_sodium">Low-Sodium</string>
+    <string name="vegan">Vegan</string>
+    <string name="nut_allergy">Nut-Allergy</string>
+    <string name="accessibility">Accessibility</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="reset_defaults">Reset to Defaults</string>
+    <string name="reset_defaults_title">Reset Settings?</string>
+    <string name="reset_defaults_message">This will reset:\n\n• Name\n• Dietary profile\n• Font size\n• Speech speed\n• Theme\n• Auto TTS\n• AI toggle\n• Tutorial progress\n\nAre you sure?</string>
+    <string name="reset_defaults_done">All settings reset to defaults</string>
+    <string name="clear_history_title">Clear History?</string>
+    <string name="clear_history_message">This will permanently delete all your scan history. Are you sure?</string>
+    <string name="confirm">Confirm</string>
+    <string name="tts_toggle">Auto Text-to-Speech</string>
+    <string name="tts_speed_label">Speech Speed</string>
+    <string name="large_text_toggle">Large Text</string>
+    <string name="font_size_label">Font Size</string>
+    <string name="font_small">Small</string>
+    <string name="font_medium">Medium</string>
+    <string name="font_large">Large</string>
+    <string name="language_label">Language</string>
+    <string name="ai_toggle">AI Recommendations</string>
+    <string name="dark_mode_toggle">Dark Mode</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <!-- About -->
+    <string name="about_app_name">NFC-AI: Smart Shopping Assistant</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_version_format">Version %s</string>
+    <string name="about_university">Saudi Electronic University</string>
+    <string name="about_department">College of Computing &amp; Informatics</string>
+    <string name="about_supervisor">Supervisor: Dr. Moner Alsader</string>
+    <string name="about_team_title">Development Team</string>
+    <string name="about_team_members">Hassan AlHassan\nKhalid AlHelal\nIbrahim AlSayah\nMohammed AlHajjiAhmed\nAli AlQadhib</string>
+    <string name="about_description">NFC-AI Shopping Assistant is an accessibility-focused smart shopping app designed for the Saudi market. Using NFC technology, users can instantly scan products to view detailed nutritional information, allergen warnings, and safe alternative suggestions.\n\nKey features include bilingual support (Arabic and English), text-to-speech with neural voice synthesis for visually impaired users, real-time allergen conflict detection based on personal dietary profiles, AI-powered product recommendations that suggest safer alternatives using advanced language models, and a comprehensive scan history.\n\nDeveloped as a senior project at the Saudi Electronic University, College of Computing and Informatics.</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">NFC-AI: Smart Shopping Assistant</string>
+    <string name="welcome_subtitle">Your smart shopping assistant</string>
+    <string name="welcome_feature_1">Scan products instantly for full info</string>
+    <string name="welcome_feature_2">Get AI-powered alternative recommendations</string>
+    <string name="welcome_feature_3">Allergen warnings &amp; dietary profile matching</string>
+    <string name="welcome_feature_4">Arabic &amp; English with voice read-aloud</string>
+    <string name="welcome_get_started">Get Started</string>
+    <string name="welcome_enter_name">Enter your name</string>
+    <string name="name_required">Please enter your name</string>
+
+    <!-- Errors -->
+    <string name="product_not_found">Product not found. Tag ID: %s</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="nfc_read_error">Could not read product</string>
+
+    <!-- NFC Simulation -->
+    <string name="simulate_nfc_scan">Simulate Product Scan</string>
+    <string name="simulate_dialog_title">Select a Product</string>
+    <string name="simulate_dialog_message">Choose a product to simulate scanning:</string>
+
+    <!-- Tutorial Spotlight -->
+    <string name="reset_tutorial">Show Tutorial Again</string>
+    <string name="tutorial_reset_done">Tutorial will show again on each screen</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_skip">Skip</string>
+    <string name="tutorial_done">Done</string>
+    <string name="tutorial_home_scan_title">Scan Products</string>
+    <string name="tutorial_home_scan_desc">Hold your phone near a product to scan it and get full details</string>
+    <string name="tutorial_home_search_title">Search Products</string>
+    <string name="tutorial_home_search_desc">Search for any product by name</string>
+    <string name="tutorial_home_recent_title">Recent Scans</string>
+    <string name="tutorial_home_recent_desc">Your recently scanned products appear here</string>
+    <string name="tutorial_nav_history_title">Scan History</string>
+    <string name="tutorial_nav_history_desc">View all your previously scanned products and filter by allergens</string>
+    <string name="tutorial_nav_settings_title">Settings</string>
+    <string name="tutorial_nav_settings_desc">Set your dietary profile, language, and accessibility preferences</string>
+    <string name="tutorial_nav_about_title">About</string>
+    <string name="tutorial_nav_about_desc">Learn about the app and the team behind it</string>
+    <string name="tutorial_settings_profile_title">Your Profile</string>
+    <string name="tutorial_settings_profile_desc">Change your display name</string>
+    <string name="tutorial_settings_dietary_title">Dietary Restrictions</string>
+    <string name="tutorial_settings_dietary_desc">Select your allergies and dietary restrictions</string>
+    <string name="tutorial_settings_accessibility_title">Accessibility</string>
+    <string name="tutorial_settings_accessibility_desc">Customize text-to-speech, dark mode, text size, and language</string>
+    <string name="tutorial_settings_ai_title">AI Recommendations</string>
+    <string name="tutorial_settings_ai_desc">Enable or disable AI-powered product alternatives</string>
+    <string name="tutorial_settings_reset_title">Reset Tutorial</string>
+    <string name="tutorial_settings_reset_desc">Replay the tutorial anytime if you missed something</string>
+    <string name="tutorial_history_filters_title">Filter Scans</string>
+    <string name="tutorial_history_filters_desc">Filter your scans by category to find products quickly</string>
+    <string name="tutorial_history_clear_title">Clear History</string>
+    <string name="tutorial_history_clear_desc">Clear all your scan history</string>
+    <string name="tutorial_history_list_title">Scan History</string>
+    <string name="tutorial_history_list_desc">Tap any product to view its full details again</string>
+
+    <!-- Badges and labels used in adapters -->
+    <string name="badge_allergen">⚠ Allergen</string>
+    <string name="badge_safe">✓ Safe</string>
+    <string name="no_common_allergens">✓ No common allergens</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="weight_format">%dg</string>
+    <string name="allergen_none">none</string>
+
+    <!-- TTS speech templates -->
+    <string name="tts_product">%s.</string>
+    <string name="tts_brand">By %s.</string>
+    <string name="tts_calories">%d calories per 100 grams.</string>
+    <string name="tts_allergens">Common allergies: %s.</string>
+    <string name="retry">Retry</string>
+    <string name="ai_needs_internet">AI Recommendations require internet connection</string>
+    <string name="tts_ingredients">Ingredients: %s.</string>
+    <string name="tts_no_allergens">No common allergens.</string>
+    <string name="tts_nutrition_detail">%d grams protein, %d grams carbs, %d grams fat.</string>
+    <string name="tts_alternatives">Alternatives: </string>
+    <string name="tts_allergen_warning">Warning! This product contains %s which conflicts with your dietary profile.</string>
+
+    <!-- Simulate product names (data, not UI — but kept in resources for localization) -->
+    <string-array name="simulate_product_names">
+        <item>Almarai Full Fat Milk</item>
+        <item>Whole Wheat Bread</item>
+        <item>Mixed Nut Snack Pack</item>
+        <item>Oat Milk Unsweetened</item>
+        <item>Greek Yogurt Plain</item>
+        <item>Al Safi Danone Laban</item>
+        <item>Americana Chicken Nuggets</item>
+        <item>Nadec Cheddar Cheese Slices</item>
+        <item>Al Rabie Apple Juice</item>
+        <item>Goody Pasta Spaghetti</item>
+        <item>Almarai Vanilla Ice Cream</item>
+        <item>Puck Cream Cheese</item>
+        <item>Weetabix Cereal</item>
+        <item>Galaxy Chocolate Bar</item>
+        <item>KDD Tomato Ketchup</item>
+    </string-array>
+
+    <!-- Local fallback AI recommendations -->
+    <string-array name="rec_dairy_names">
+        <item>Oat Milk (Oatly)</item>
+        <item>Almond Milk (Almarai)</item>
+        <item>Soy Milk (Alpro)</item>
+    </string-array>
+    <string-array name="rec_dairy_reasons">
+        <item>Dairy-free alternative, rich in fiber</item>
+        <item>Low calorie, nut-based dairy substitute</item>
+        <item>High protein dairy-free option</item>
+    </string-array>
+    <string-array name="rec_gluten_names">
+        <item>Rice Cakes (Kallo)</item>
+        <item>Gluten-Free Bread (Schar)</item>
+        <item>Corn Tortillas (Mission)</item>
+    </string-array>
+    <string-array name="rec_gluten_reasons">
+        <item>Gluten-free, light snack option</item>
+        <item>Certified gluten-free bread</item>
+        <item>Naturally gluten-free wrap</item>
+    </string-array>
+    <string-array name="rec_nut_names">
+        <item>Roasted Chickpeas (Bazella)</item>
+        <item>Sunflower Seeds (ALRIFAI)</item>
+        <item>Pumpkin Seeds (Duru)</item>
+    </string-array>
+    <string-array name="rec_nut_reasons">
+        <item>Nut-free protein snack</item>
+        <item>Nut-free, rich in vitamin E</item>
+        <item>Nut-free, high in minerals</item>
+    </string-array>
+    <string-array name="rec_general_names">
+        <item>Fresh Fruit Mix</item>
+        <item>Hummus (Al Raii)</item>
+        <item>Plain Rice (Abu Kass)</item>
+    </string-array>
+    <string-array name="rec_general_reasons">
+        <item>Natural, no allergens, vitamin-rich</item>
+        <item>High protein, plant-based option</item>
+        <item>Simple, allergen-free staple</item>
+    </string-array>
+</resources>

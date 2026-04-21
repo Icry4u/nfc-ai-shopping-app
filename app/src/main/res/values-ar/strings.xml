@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">\u200FNFC-AI للتسوق</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_about">حول</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_message">صباح الخير، %s</string>
+    <string name="nfc_status_on">\u200FNFC نشط</string>
+    <string name="nfc_status_off">\u200FNFC معطّل</string>
+    <string name="nfc_instruction">قرّب هاتفك من المنتج للمسح</string>
+    <string name="nfc_not_supported">\u200FNFC غير مدعوم على هذا الجهاز</string>
+    <string name="nfc_disabled_message">\u200FNFC معطّل. يُرجى تفعيله من الإعدادات لمسح المنتجات.</string>
+    <string name="enable_nfc">تفعيل \u200FNFC</string>
+    <string name="recent_scans">عمليات المسح الأخيرة</string>
+    <string name="no_recent_scans">لا توجد عمليات مسح بعد. جرّب مسح منتج!</string>
+    <string name="search_hint">ابحث عن منتج...</string>
+    <string name="search_not_found">المنتج غير موجود</string>
+
+    <!-- Product Detail -->
+    <string name="product_detail">تفاصيل المنتج</string>
+    <string name="nutrition_info">المعلومات الغذائية</string>
+    <string name="calories_label">سعرات</string>
+    <string name="protein_label">بروتين</string>
+    <string name="carbs_label">كربوهيدرات</string>
+    <string name="fat_label">دهون</string>
+    <string name="per_100g">لكل 100 جرام</string>
+    <string name="allergens_label">الحساسية الشائعة</string>
+    <string name="ingredients_label">المكونات</string>
+    <string name="ai_recommendations">توصيات الذكاء الاصطناعي</string>
+    <string name="ai_unavailable">توصيات الذكاء الاصطناعي غير متوفرة</string>
+    <string name="read_aloud">قراءة بصوت عالٍ</string>
+    <string name="match_percent">%d%% تطابق</string>
+    <string name="allergen_warning_title">⚠️ تحذير من الحساسية</string>
+    <string name="allergen_warning_message">هذا المنتج يحتوي على مسببات حساسية تتعارض مع نظامك الغذائي: %s</string>
+
+    <!-- History -->
+    <string name="scan_history">سجل المسح</string>
+    <string name="no_history">لا يوجد سجل مسح بعد</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_allergens">⚠ مسببات الحساسية</string>
+    <string name="filter_safe">✓ آمن</string>
+    <string name="filter_today">اليوم</string>
+    <string name="time_just_now">الآن</string>
+    <string name="time_minutes_ago">منذ %d دقيقة</string>
+    <string name="time_hours_ago">منذ %d ساعة</string>
+    <string name="time_days_ago">منذ %d يوم</string>
+
+    <!-- Settings -->
+    <string name="settings">الإعدادات</string>
+    <string name="user_profile">الملف الشخصي</string>
+    <string name="user_name">الاسم</string>
+    <string name="stats">الإحصائيات</string>
+    <string name="total_scans">إجمالي المسح</string>
+    <string name="alternatives_used">بدائل مستخدمة</string>
+    <string name="allergen_alerts">تنبيهات الحساسية</string>
+    <string name="dietary_profile">النظام الغذائي</string>
+    <string name="dairy_free">خالٍ من الألبان</string>
+    <string name="gluten_free">خالٍ من الغلوتين</string>
+    <string name="low_sodium">قليل الصوديوم</string>
+    <string name="vegan">نباتي</string>
+    <string name="nut_allergy">حساسية المكسرات</string>
+    <string name="accessibility">إمكانية الوصول</string>
+    <string name="theme_label">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="reset_defaults">إعادة الإعدادات الافتراضية</string>
+    <string name="reset_defaults_title">إعادة الإعدادات؟</string>
+    <string name="reset_defaults_message">سيتم إعادة:\n\n• الاسم\n• النظام الغذائي\n• حجم الخط\n• سرعة القراءة\n• المظهر\n• القراءة التلقائية\n• توصيات الذكاء الاصطناعي\n• الشرح التوضيحي\n\nهل أنت متأكد؟</string>
+    <string name="reset_defaults_done">تمت إعادة جميع الإعدادات</string>
+    <string name="clear_history_title">مسح السجل؟</string>
+    <string name="clear_history_message">سيتم حذف جميع سجلات المسح نهائياً. هل أنت متأكد؟</string>
+    <string name="confirm">تأكيد</string>
+    <string name="tts_toggle">قراءة تلقائية للنص</string>
+    <string name="tts_speed_label">سرعة القراءة</string>
+    <string name="large_text_toggle">نص كبير</string>
+    <string name="font_size_label">حجم الخط</string>
+    <string name="font_small">صغير</string>
+    <string name="font_medium">متوسط</string>
+    <string name="font_large">كبير</string>
+    <string name="language_label">اللغة</string>
+    <string name="ai_toggle">توصيات الذكاء الاصطناعي</string>
+    <string name="dark_mode_toggle">الوضع الداكن</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <!-- About -->
+    <string name="about_app_name">\u200FNFC-AI: مساعد التسوق الذكي</string>
+    <string name="about_version">الإصدار 1.0</string>
+    <string name="about_version_format">الإصدار %s</string>
+    <string name="about_university">الجامعة السعودية الإلكترونية</string>
+    <string name="about_department">كلية الحوسبة والمعلوماتية</string>
+    <string name="about_supervisor">المشرف: د. منير الصادر</string>
+    <string name="about_team_title">فريق التطوير</string>
+    <string name="about_team_members">حسن الحسن\nخالد الهلال\nإبراهيم الصياح\nمحمد الحاجي أحمد\nعلي القضيب</string>
+    <string name="about_description">مساعد التسوق الذكي \u200FNFC-AI هو تطبيق تسوق ذكي يركّز على سهولة الوصول، مُصمَّم خصيصاً للسوق السعودي. باستخدام تقنية \u200FNFC، يمكن للمستخدمين مسح المنتجات فوراً لعرض المعلومات الغذائية التفصيلية وتحذيرات الحساسية واقتراحات البدائل الآمنة.\n\nمن أبرز المميزات: دعم ثنائي اللغة (العربية والإنجليزية)، تحويل النص إلى كلام بأصوات عصبية متقدمة لخدمة المستخدمين من ذوي الإعاقة البصرية، كشف تعارض مسببات الحساسية تلقائياً بناءً على النظام الغذائي الشخصي، توصيات ذكية بمنتجات بديلة آمنة باستخدام نماذج الذكاء الاصطناعي المتقدمة، وسجل شامل لعمليات المسح.\n\nتم تطويره كمشروع تخرج في الجامعة السعودية الإلكترونية، كلية الحوسبة والمعلوماتية.</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">NFC-AI: Smart Shopping Assistant</string>
+    <string name="welcome_subtitle">مساعدك الذكي للتسوق</string>
+    <string name="welcome_feature_1">امسح المنتجات للحصول على معلومات فورية</string>
+    <string name="welcome_feature_2">احصل على توصيات بدائل ذكية بالذكاء الاصطناعي</string>
+    <string name="welcome_feature_3">تنبيهات الحساسية ومطابقة النظام الغذائي</string>
+    <string name="welcome_feature_4">عربي وإنجليزي مع قراءة صوتية</string>
+    <string name="welcome_get_started">ابدأ الآن</string>
+    <string name="welcome_enter_name">أدخل اسمك</string>
+    <string name="name_required">الرجاء إدخال اسمك</string>
+
+    <!-- Errors -->
+    <string name="product_not_found">المنتج غير موجود. معرّف البطاقة: \u200F%s</string>
+    <string name="error_loading">خطأ في تحميل البيانات</string>
+    <string name="nfc_read_error">تعذّر قراءة المنتج</string>
+
+    <!-- NFC Simulation -->
+    <string name="simulate_nfc_scan">محاكاة مسح المنتج</string>
+    <string name="simulate_dialog_title">اختر منتجاً</string>
+    <string name="simulate_dialog_message">اختر منتجاً لمحاكاة مسحه:</string>
+
+    <!-- Tutorial Spotlight -->
+    <string name="reset_tutorial">إعادة عرض الشرح التوضيحي</string>
+    <string name="tutorial_reset_done">سيظهر الشرح مجدداً في كل شاشة</string>
+    <string name="tutorial_next">التالي</string>
+    <string name="tutorial_skip">تخطي</string>
+    <string name="tutorial_done">تم</string>
+    <string name="tutorial_home_scan_title">مسح المنتجات</string>
+    <string name="tutorial_home_scan_desc">قرّب هاتفك من المنتج لمسحه والحصول على التفاصيل</string>
+    <string name="tutorial_home_search_title">البحث عن منتج</string>
+    <string name="tutorial_home_search_desc">ابحث عن أي منتج بالاسم</string>
+    <string name="tutorial_home_recent_title">آخر المنتجات الممسوحة</string>
+    <string name="tutorial_home_recent_desc">تظهر هنا المنتجات التي مسحتها مؤخراً</string>
+    <string name="tutorial_nav_history_title">سجل المسح</string>
+    <string name="tutorial_nav_history_desc">عرض جميع المنتجات الممسوحة سابقاً والتصفية حسب الحساسية</string>
+    <string name="tutorial_nav_settings_title">الإعدادات</string>
+    <string name="tutorial_nav_settings_desc">ضبط نظامك الغذائي واللغة وإعدادات الوصول</string>
+    <string name="tutorial_nav_about_title">حول التطبيق</string>
+    <string name="tutorial_nav_about_desc">تعرّف على التطبيق والفريق</string>
+    <string name="tutorial_settings_profile_title">ملفك الشخصي</string>
+    <string name="tutorial_settings_profile_desc">غيّر اسمك المعروض</string>
+    <string name="tutorial_settings_dietary_title">القيود الغذائية</string>
+    <string name="tutorial_settings_dietary_desc">حدّد حساسياتك وقيودك الغذائية</string>
+    <string name="tutorial_settings_accessibility_title">إمكانية الوصول</string>
+    <string name="tutorial_settings_accessibility_desc">تخصيص القراءة الصوتية والوضع الداكن وحجم النص واللغة</string>
+    <string name="tutorial_settings_ai_title">توصيات الذكاء الاصطناعي</string>
+    <string name="tutorial_settings_ai_desc">تفعيل أو تعطيل بدائل المنتجات بالذكاء الاصطناعي</string>
+    <string name="tutorial_settings_reset_title">إعادة الشرح</string>
+    <string name="tutorial_settings_reset_desc">أعد عرض الشرح التوضيحي في أي وقت</string>
+    <string name="tutorial_history_filters_title">تصفية المنتجات</string>
+    <string name="tutorial_history_filters_desc">صنّف منتجاتك الممسوحة للعثور عليها بسرعة</string>
+    <string name="tutorial_history_clear_title">مسح السجل</string>
+    <string name="tutorial_history_clear_desc">احذف جميع سجلات المسح السابقة</string>
+    <string name="tutorial_history_list_title">سجل المنتجات</string>
+    <string name="tutorial_history_list_desc">اضغط على أي منتج لعرض تفاصيله مجدداً</string>
+
+    <!-- Badges and labels used in adapters -->
+    <string name="badge_allergen">⚠ حساسية</string>
+    <string name="badge_safe">✓ آمن</string>
+    <string name="no_common_allergens">✓ لا توجد مسببات حساسية</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="weight_format">%d جرام</string>
+    <string name="allergen_none">لَا يُوجَد</string>
+
+    <!-- TTS speech templates (with tashkeel for correct pronunciation) -->
+    <string name="tts_product">%s.</string>
+    <string name="tts_brand">مِنْ %s.</string>
+    <string name="tts_calories">%d سُعْرَةٌ حَرَارِيَّةٌ لِكُلِّ مِئَةِ جْرَام.</string>
+    <string name="tts_allergens">الحَسَاسِيَّةُ الشَّائِعَة: %s.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="ai_needs_internet">توصيات الذكاء الاصطناعي تتطلب اتصالاً بالإنترنت</string>
+    <string name="tts_ingredients">المُكَوِّنَات: %s.</string>
+    <string name="tts_no_allergens">لَا تُوجَدُ مُسَبِّبَاتُ حَسَاسِيَّة.</string>
+    <string name="tts_nutrition_detail">%d جْرَامْ بْرُوتِين، %d جْرَامْ كَرْبُوهَيْدْرَات، %d جْرَامْ دُهُون.</string>
+    <string name="tts_alternatives">اَلْبَدَائِلُ: </string>
+    <string name="tts_allergen_warning">تَحْذِيرٌ! هَذَا الْمُنْتَجُ يَحْتَوِي عَلَى %s وَالَّتِي تَتَعَارَضُ مَعَ نِظَامِكَ الْغِذَائِيِّ.</string>
+
+    <!-- Simulate product names -->
+    <string-array name="simulate_product_names">
+        <item>حليب المراعي كامل الدسم</item>
+        <item>خبز القمح الكامل</item>
+        <item>علبة مكسرات مشكلة</item>
+        <item>حليب الشوفان غير محلّى</item>
+        <item>زبادي يوناني سادة</item>
+        <item>لبن الصافي دانون</item>
+        <item>ناغتس دجاج أمريكانا</item>
+        <item>شرائح جبن شيدر نادك</item>
+        <item>عصير تفاح الربيع</item>
+        <item>معكرونة سباغيتي قودي</item>
+        <item>آيس كريم فانيلا المراعي</item>
+        <item>جبنة كريمية بوك</item>
+        <item>حبوب ويتابكس</item>
+        <item>شوكولاتة جالكسي</item>
+        <item>كاتشب طماطم كي دي دي</item>
+    </string-array>
+
+    <!-- Local fallback AI recommendations (with tashkeel for TTS) -->
+    <string-array name="rec_dairy_names">
+        <item>حَلِيبُ الشُّوفَانِ (أُوتْلِي)</item>
+        <item>حَلِيبُ اللَّوْزِ (المَرَاعِي)</item>
+        <item>حَلِيبُ الصُّويَا (أَلْبْرُو)</item>
+    </string-array>
+    <string-array name="rec_dairy_reasons">
+        <item>بَدِيلٌ خَالٍ مِنَ الأَلْبَانِ، غَنِيٌّ بِالأَلْيَاف</item>
+        <item>قَلِيلُ السُّعْرَاتِ، بَدِيلٌ نَبَاتِيّ</item>
+        <item>عَالِي البْرُوتِين، خَالٍ مِنَ الأَلْبَان</item>
+    </string-array>
+    <string-array name="rec_gluten_names">
+        <item>كَعْكُ الأَرُزِّ (كَالُو)</item>
+        <item>خُبْزٌ خَالٍ مِنَ الغْلُوتِين (شَار)</item>
+        <item>خُبْزُ الذُّرَةِ (مِيشِن)</item>
+    </string-array>
+    <string-array name="rec_gluten_reasons">
+        <item>خَالٍ مِنَ الغْلُوتِين، وَجْبَةٌ خَفِيفَة</item>
+        <item>خُبْزٌ مُعْتَمَدٌ خَالٍ مِنَ الغْلُوتِين</item>
+        <item>خَالٍ مِنَ الغْلُوتِينِ بِشَكْلٍ طَبِيعِيّ</item>
+    </string-array>
+    <string-array name="rec_nut_names">
+        <item>حِمِّصٌ مُحَمَّصٌ (بَازِيلَا)</item>
+        <item>بُذُورُ دَوَّارِ الشَّمْسِ (الرِّفَاعِي)</item>
+        <item>بُذُورُ اليَقْطِينِ (دُورُو)</item>
+    </string-array>
+    <string-array name="rec_nut_reasons">
+        <item>وَجْبَةٌ غَنِيَّةٌ بِالبْرُوتِين، خَالِيَةٌ مِنَ المُكَسَّرَات</item>
+        <item>خَالِيَةٌ مِنَ المُكَسَّرَاتِ، غَنِيَّةٌ بِفِيتَامِين E</item>
+        <item>خَالِيَةٌ مِنَ المُكَسَّرَاتِ، غَنِيَّةٌ بِالمَعَادِن</item>
+    </string-array>
+    <string-array name="rec_general_names">
+        <item>مَزِيجُ فَوَاكِهَ طَازَجَة</item>
+        <item>حِمِّص (الرَّائِي)</item>
+        <item>أَرُزٌّ سَادَة (أَبُو كَاس)</item>
+    </string-array>
+    <string-array name="rec_general_reasons">
+        <item>طَبِيعِيّ، خَالٍ مِنَ الحَسَاسِيَّةِ، غَنِيٌّ بِالفِيتَامِينَات</item>
+        <item>عَالِي البْرُوتِين، نَبَاتِيّ</item>
+        <item>بَسِيط، خَالٍ مِنَ الحَسَاسِيَّة</item>
+    </string-array>
+</resources>

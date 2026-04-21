@@ -1,42 +1,41 @@
-# Android app source (docs-only repo)
-app/
-gradle/
+# ── Build outputs ─────────────────────────────────────────────────────────────
+/build/
+app/build/
+app/.gradle/
 .gradle/
-build/
-*.gradle
-gradlew
-gradlew.bat
+
+# ── Local configuration (machine-specific) ────────────────────────────────────
 local.properties
 
-# Claude settings (contains API keys)
-.claude/
-
-# Python test scripts (contain API keys)
-test_*.py
-gen_*.py
-*.py
-
-# IDE
+# ── IDE ───────────────────────────────────────────────────────────────────────
 .idea/
+app/.idea/
 *.iml
 
-# Generated site (mkdocs gh-deploy handles this)
+# ── APK / binaries ────────────────────────────────────────────────────────────
+*.apk
+*.aab
+
+# ── MkDocs generated site ─────────────────────────────────────────────────────
 site/
 
-# Project reports
-*.docx
-*.pdf
-
-# Java crash logs
+# ── Crash logs ────────────────────────────────────────────────────────────────
 hs_err_*.log
 replay_*.log
 
-# Gradle properties
-gradle.properties
-
-# APK files
-*.apk
-
-# OS
+# ── OS ────────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+
+# ── Python dev scripts (not part of submission) ───────────────────────────────
+test_*.py
+gen_*.py
+build_presentation.py
+generate_db.py
+
+# ── Claude settings ───────────────────────────────────────────────────────────
+.claude/
+
+# ── Canva icon exports (temp) ─────────────────────────────────────────────────
+canva_icon*.png
+icon_ss*.png
